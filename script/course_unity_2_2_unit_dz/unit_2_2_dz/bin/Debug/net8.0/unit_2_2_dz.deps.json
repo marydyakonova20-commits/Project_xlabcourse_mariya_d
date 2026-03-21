@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "unit_2_2_dz/1.0.0": {
+        "runtime": {
+          "unit_2_2_dz.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "unit_2_2_dz/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
